@@ -1,0 +1,3 @@
+Name          ResourceGroup    PowerState    PublicIps     Fqdns    Location      Zones
+------------  ---------------  ------------  ------------  -------  ------------  -------
+demo-machine  AZURE-DEMO       VM running    20.244.3.150           centralindia  1

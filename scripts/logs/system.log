@@ -1,0 +1,38 @@
+===================================
+Monitoring Run: Sat May  9 07:43:08 UTC 2026
+===================================
+Name          ResourceGroup    PowerState    PublicIps     Fqdns    Location      Zones
+------------  ---------------  ------------  ------------  -------  ------------  -------
+demo-machine  AZURE-DEMO       VM running    20.244.3.150           centralindia  1
+
+===================================
+Monitoring Run: Sat May  9 07:46:15 UTC 2026
+===================================
+Name          ResourceGroup    PowerState    PublicIps     Fqdns    Location      Zones
+------------  ---------------  ------------  ------------  -------  ------------  -------
+demo-machine  AZURE-DEMO       VM running    20.244.3.150           centralindia  1
+
+===================================
+Monitoring Run: Sat May  9 07:48:04 UTC 2026
+===================================
+Name          ResourceGroup    PowerState    PublicIps     Fqdns    Location      Zones
+------------  ---------------  ------------  ------------  -------  ------------  -------
+demo-machine  AZURE-DEMO       VM running    20.244.3.150           centralindia  1
+
+===================================
+Monitoring Run: Sat May  9 07:48:48 UTC 2026
+===================================
+===================================
+Monitoring Run: Sat May  9 07:49:09 UTC 2026
+===================================
+Name          ResourceGroup    PowerState    PublicIps     Fqdns    Location      Zones
+------------  ---------------  ------------  ------------  -------  ------------  -------
+demo-machine  AZURE-DEMO       VM running    20.244.3.150           centralindia  1
+
+===================================
+Monitoring Run: Sat May  9 07:54:15 UTC 2026
+===================================
+Name          ResourceGroup    PowerState    PublicIps     Fqdns    Location      Zones
+------------  ---------------  ------------  ------------  -------  ------------  -------
+demo-machine  AZURE-DEMO       VM running    20.244.3.150           centralindia  1
+

@@ -1,0 +1,9 @@
+Name                                     Location      Status
+---------------------------------------  ------------  ---------
+Azure-Demo                               eastus        Succeeded
+NetworkWatcherRG                         eastus        Succeeded
+BastionVM_group                          eastus        Succeeded
+Avd-class                                eastus        Succeeded
+ResourceMoverRG-eastus-centralindia-inc  centralindia  Succeeded
+Azure-Demo-centralindia                  centralindia  Succeeded
+cloudtech_group                          southindia    Succeeded
